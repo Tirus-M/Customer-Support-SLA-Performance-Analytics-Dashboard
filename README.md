@@ -1,4 +1,4 @@
-# 🎧 Customer Support & SLA Performance Analytics Dashboard
+# Customer Support & SLA Performance Analytics Dashboard
 
 An interactive, 3-page **Power BI** reporting solution analyzing **12,000,000 support ticket records** across a 16-year timeline (**2010–2025**) to monitor resolution speed, Service Level Agreement (SLA) compliance, customer satisfaction (**CSAT**), and regional workload surges.
 
