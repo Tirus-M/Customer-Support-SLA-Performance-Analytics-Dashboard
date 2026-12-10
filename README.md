@@ -55,3 +55,4 @@ Built end-to-end in **Python** and **Power BI Desktop** with performance optimiz
 ## 📂 Explore the Project
 * **Full 3-Page Visual Walkthrough:** View [`Customer_Support_SLA_Dashboard.pdf`](Customer_Support_SLA_Dashboard.pdf) directly in your browser.
 * **Reproducible 12M-Row Dataset Script:** Run [`Generate_12m_tickets_2010_2025.py`](Generate_12m_tickets_2010_2025.py) in Python (`pandas`, `numpy`) to generate the full 12,000,000-row dataset locally.
+* **Power BI Report:** Open this link to view (https://app.powerbi.com/groups/cce47b3c-e809-4d42-85d8-a4e2b1a263de/reports/f3a19f33-76c0-45ce-8d65-c80d84b2dffe/635dc655bf3eea044b18?ctid=e4c189ca-42da-4df6-9978-e27409a4d18a&experience=power-bi)
